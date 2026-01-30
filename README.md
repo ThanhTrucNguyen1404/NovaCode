@@ -1,4 +1,4 @@
-<img width="626" height="856" alt="image" src="https://github.com/user-attachments/assets/4ab56950-63e0-41a4-ae04-1ad1e888c594" /># NovaCode
+# NovaCode
 Chào mọi người !
 
 Em mong là Application này có thể giúp ích được cho mọi người !
