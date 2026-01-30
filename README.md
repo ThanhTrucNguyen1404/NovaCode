@@ -1,0 +1,2 @@
+# NovaCode
+Chào mọi người !
